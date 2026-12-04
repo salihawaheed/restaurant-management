@@ -1,7 +1,7 @@
 <?php
 declare(strict_types=1);
 
-$pageTitle = 'Privacy Policy | Zayvora Multi-Cuisine Restaurant';
+$pageTitle = 'Privacy Policy | Zayvora Multi-Cuisine Restaurant,restaurant management project';
 require_once __DIR__ . '/includes/header.php';
 ?>
 

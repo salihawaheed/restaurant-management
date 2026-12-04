@@ -1,7 +1,7 @@
 <?php
 declare(strict_types=1);
 
-$pageTitle = 'Contact Us | Zayvora Multi-Cuisine Restaurant';
+$pageTitle = 'Contact Us | Zayvora Multi-Cuisine Restaurant' restaurant management system;
 require_once __DIR__ . '/includes/header.php';
 
 $successMessage = '';
